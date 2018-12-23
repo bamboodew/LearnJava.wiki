@@ -5,6 +5,7 @@ Welcome to the king wiki!
 **1、main中的arges的含义？**
 
 **2、parameters和arges的区别？**
+
 11/30/2011MASTER  LEAVE A COMMENT
 在对一个函数写一个注释时，我在考虑到底该用parameter还是用argument来描述其参数呢。
 
@@ -23,8 +24,8 @@ While using those methods, values passed to those variables are called arguments
 
 **4、indexof()的使用方法**
 
-private static void testIndexOf() {  
-    String string = "aaa456ac";  
+`private static void testIndexOf() {  `
+    `String string = "aaa456ac";  `
   
     //查找指定字符是在字符串中的下标。在则返回所在字符串下标；不在则返回-1.  
     System.out.println(string.indexOf("b"));//indexOf(String str)；返回结果：-1，"b"不存在  
